@@ -4,4 +4,6 @@ torchvision
 pandas
 Pillow
 opencv-python
-
+fastapi
+uvicorn[standard]
+python-multipart
